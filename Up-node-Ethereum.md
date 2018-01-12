@@ -7,7 +7,9 @@
 
 `apt install software-properties-common`
 `sudo add-apt-repository -y ppa:ethereum/ethereum`
+
 Далее ставим стабильную версию Go Ethereum:
+
 `sudo apt update`
 `sudo apt install ethereum`
 
