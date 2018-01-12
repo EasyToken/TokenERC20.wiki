@@ -11,7 +11,9 @@ or
 1. /dir/.ethereum - the path to the Nod's database
 2. Ip Address - IP address of the machine
 
+The difference between these commands is that in the first variant, the node for development is launched, in which you create one Ethereum purse with a huge balance in the account. The second option creates a Test node in which the balance needs to be typed using local mining.
 
+The entire list of Geth commands is [here](https://github.com/ethereum/go-ethereum/wiki/Command-Line-Options)
 
 ***
 
@@ -31,4 +33,4 @@ or
 
 Разница между этими командами в том что в первом варианте запускаеться ноду для разработок, в которой у Вас создаеться один кошелек Ethereum с огромным балансом на счету. Второй вариант создает Тестовую ноду, в которой баланс необходимо набрать с помощью локального майнинга.
 
-Весь перечень Geth комманд есть [тут](https://github.com/ethereum/go-ethereum/wiki/Command-Line-Options)
+Весь перечень Geth комманд есть [здесь](https://github.com/ethereum/go-ethereum/wiki/Command-Line-Options)
