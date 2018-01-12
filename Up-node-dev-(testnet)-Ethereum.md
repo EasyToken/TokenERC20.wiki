@@ -9,7 +9,7 @@
 
 `geth --rpcport "8545" --datadir **/dir/.ethereum** --testnet --rpc --rpcapi admin,debug,miner,ssh,txpool,personal,db,eth,net,web3 --rpcaddr "**Ip Address**" console`
 
-1) /patch/.ethereum - путь к базе Ноды
+1) /dir/.ethereum - путь к базе Ноды
 2) Ip Address - IP адрес машинки
 
 Разница между этими командами в том что в первом варианте запускаеться ноду для разработок, в которой у Вас создаеться один кошелек Ethereum с огромным балансом на счету. Второй вариант создает Тестовую ноду, в которой баланс необходимо набрать с помощью локального майнинга.
