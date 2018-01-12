@@ -29,9 +29,9 @@
 
 Запускаем ноду с необходимыми параметрами:
 
-`geth --port "30303" --fast --cache=512 --rpcapi personal,db,eth,net,web3 --keystore "**/path / for / keystore**" --rpc --rpcaddr "**IP ADDRESS NODE**" console`
+`geth --port "30303" --fast --cache=512 --rpcapi personal,db,eth,net,web3 --keystore "**/dir / for / keystore**" --rpc --rpcaddr "**IP ADDRESS NODE**" console`
 
-1)/path/for/keystore - Это каталог для Ваших кошельков
+1)/dir/for/keystore - Это каталог для Ваших кошельков
 2)IP ADDRESS NODE - Это IP адресс вашей машинки. Если у Вашей машинки два IP адреса, внешний и внутренний, то зависимости от того в какой подсети вы запускаете такой IP адрес и вводите.
 Например локальный IP Адрес 192.168.0.2 и Вы хотите поднять тестовую ноду для разработок, то вводите именно его.
 Если вы хотите пднять боевую ноду которая смотрит в мир, то вводите IP адрес котрый сомтрит наружу.
