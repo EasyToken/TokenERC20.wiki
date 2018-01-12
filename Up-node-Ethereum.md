@@ -2,20 +2,31 @@
 
 ## Russian
 ### Установка:
+
 Чтобы добавить репозиторий нужно запустить:
+
 `apt install software-properties-common`
 `sudo add-apt-repository -y ppa:ethereum/ethereum`
 Далее ставим стабильную версию Go Ethereum:
 `sudo apt update`
 `sudo apt install ethereum`
+
 Устанавливаем Screen (Для для запуска ноды в фоне):
+
 `apt install screen`
+
 Устанавливаем консольный Клиент Geth:
+
 `apt install geth`
+
 ### Запуск:
+
 Переходим в Screen:
+
 `screen -S EthereumNode`
+
 Запускаем ноду с необходимыми параметрами:
+
 `geth --port "30303" --fast --cache=512 --rpcapi personal,db,eth,net,web3 --keystore "**/path / for / keystore**" --rpc --rpcaddr "**IP ADDRESS NODE**" console`
 
 1)/path/for/keystore - Это каталог для Ваших кошельков
@@ -27,13 +38,18 @@
 
 Для дальнейшего вызова запущеннго Geth, необходимо развернуть терминал с запущеным Geth в Screen:
 Вводим команду для просмотра запущеных Screen:
+
 `screen -list`
+
 Получаем следующего вида вывод:
+
 > There is a screen on:
 > 	1141.EthereumNode (12/16/2017 09:36:50 PM)	(Detached)
 > 1 Socket in /var/run/screen/S-root.
 
 Открываем Screen с запущенным Geth:
-screen -r 1141
+
+`screen -r 1141`
+
 Хочу обратить внимание кто не вкурсе, что необходимо брать ID screen, он до названия screen которое мы задали ранее.
 Если у Вас какимто образом отвалился терминал, то обычным способом через ключ **-r** открыть не удасться. В этом случае используйте ключ **-x** .
