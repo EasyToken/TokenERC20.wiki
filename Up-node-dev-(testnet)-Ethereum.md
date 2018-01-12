@@ -2,6 +2,7 @@
 
 Для того чтобы развернуть dev-node нужно проделат описанное сдесь [Up node Ethereum](https://github.com/wrootlocal/TokenERC20/wiki/Up-node-Ethereum/_edit)
 Заменив строку запуска node:
+
 `geth --rpcport "8545" --datadir /opt/.ethereum --dev --rpc --rpcapi admin,debug,miner,ssh,txpool,personal,db,eth,net,web3 --rpcaddr "**Ip Address**" console`
 
 или
