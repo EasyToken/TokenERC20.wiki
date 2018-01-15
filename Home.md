@@ -20,5 +20,4 @@ To publish a contract, we need:
 
 
 ***
-
-**(Далее материал готовиться ...)**
+** (Further prepare ...) **
