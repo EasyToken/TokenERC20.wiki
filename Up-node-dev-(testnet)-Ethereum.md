@@ -1,5 +1,5 @@
 ## English
-In order to deploy the dev-node, you need to do what is described here -> [Up node Ethereum](https://github.com/wrootlocal/TokenERC20/wiki/Up-node-Ethereum/_edit)
+In order to deploy the dev-node, you need to do what is described here -> [Up node Ethereum](https://github.com/EasyToken/TokenERC20/wiki/Up-node-Ethereum/_edit)
 Replacing the startup line of the node:
 
 `geth --rpcport "8545" --datadir **/dir/.ethereum** --dev --rpc --rpcapi admin,debug,miner,ssh,txpool,personal,db,eth,net,web3 --rpcaddr "**Ip Address**" console`
@@ -19,7 +19,7 @@ The entire list of Geth commands is [here](https://github.com/ethereum/go-ethere
 
 ## Russian
 
-Для того чтобы развернуть dev-node нужно проделат описанное здесь -> [Up node Ethereum](https://github.com/wrootlocal/TokenERC20/wiki/Up-node-Ethereum/_edit)
+Для того чтобы развернуть dev-node нужно проделат описанное здесь -> [Up node Ethereum](https://github.com/EasyToken/TokenERC20/wiki/Up-node-Ethereum/_edit)
 Заменив строку запуска ноды:
 
 `geth --rpcport "8545" --datadir **/dir/.ethereum** --dev --rpc --rpcapi admin,debug,miner,ssh,txpool,personal,db,eth,net,web3 --rpcaddr "**Ip Address**" console`
