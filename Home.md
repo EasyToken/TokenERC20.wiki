@@ -20,4 +20,4 @@ To publish a contract, we need:
 
 
 ***
-** (Further prepare ...) **
+**(Further prepare ...)**
