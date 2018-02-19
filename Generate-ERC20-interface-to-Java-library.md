@@ -20,9 +20,8 @@ Contains:
 * Функция проверки баланса
 * Функцию передачи токенов
 
+Result [here](https://github.com/EasyToken/TokenERC20/tree/master/Java_lib)
 
+`solc ERC20.sol --bin --abi --optimize -o convert/`
 
-
-solc ERC20.sol --bin --abi --optimize -o convert/
-
-web3j solidity generate convert/TokenERC20.bin convert/TokenERC20.abi -o convert/ -p ru.example.token
+`web3j solidity generate convert/TokenERC20.bin convert/TokenERC20.abi -o convert/ -p ru.example.token`
