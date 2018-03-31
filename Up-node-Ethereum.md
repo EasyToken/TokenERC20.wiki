@@ -68,11 +68,13 @@ The entire list of Geth commands [here](https://github.com/ethereum/go-ethereum/
 Чтобы добавить репозиторий нужно запустить:
 
 `apt install software-properties-common`
+
 `sudo add-apt-repository -y ppa:ethereum/ethereum`
 
 Далее ставим стабильную версию Go Ethereum:
 
 `sudo apt update`
+
 `sudo apt install ethereum`
 
 Устанавливаем Screen (Для для запуска ноды в фоне):
