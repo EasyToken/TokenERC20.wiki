@@ -5,6 +5,7 @@
 To add a repository you need to run:
 
 `apt install software-properties-common`
+
 `sudo add-apt-repository -y ppa:ethereum/ethereum`
 
 Next, we put a stable version of Go Ethereum:
