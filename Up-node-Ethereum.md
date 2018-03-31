@@ -11,6 +11,7 @@ To add a repository you need to run:
 Next, we put a stable version of Go Ethereum:
 
 `sudo apt update`
+
 `sudo apt install ethereum`
 
 Install Screen (To start a node in the background):
